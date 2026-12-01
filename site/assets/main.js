@@ -119,6 +119,15 @@
       return;
     }
     if (form.botcheck && form.botcheck.value) return;
+    // Senza chiave Web3Forms: apre l'email del visitatore con la richiesta già compilata
+    if (form.access_key && form.access_key.value === 'WEB3FORMS_KEY') {
+      const v = n => (form.elements[n] && form.elements[n].value || '').trim();
+      const corpo = `Nome: ${v('Nome')} ${v('Cognome')}\nEmail: ${v('email')}\nTelefono: ${v('Telefono')}\n\n${v('Richiesta')}`;
+      location.href = 'mailto:cecconi.mi@virgilio.it?subject=' + encodeURIComponent('Richiesta dal sito') + '&body=' + encodeURIComponent(corpo);
+      esito.textContent = 'Si è aperta la tua email con la richiesta pronta: premi Invia. In alternativa chiamaci allo 050 775082.';
+      esito.classList.add('ok');
+      return;
+    }
     const btn = $('button[type=submit]', form);
     btn.disabled = true; btn.textContent = 'Invio in corso…';
     try {
