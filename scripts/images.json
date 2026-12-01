@@ -87,26 +87,6 @@
       "name": "beestudio",
       "wix": "7dff4c_5bc94fb08b58405fbcecab94e7a547ce~mv2.png",
       "logo": true
-    },
-    {
-      "name": "esterno-ulivo",
-      "wix": null
-    },
-    {
-      "name": "officina-panoramica",
-      "wix": null
-    },
-    {
-      "name": "zona-preparazione",
-      "wix": null
-    },
-    {
-      "name": "facciata",
-      "wix": null
-    },
-    {
-      "name": "piazzale",
-      "wix": null
     }
   ]
 }

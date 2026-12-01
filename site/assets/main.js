@@ -105,7 +105,7 @@
     box.appendChild(f);
   });
 
-  // Modulo contatti (invio tramite FormSubmit, senza ricaricare la pagina)
+  // Modulo contatti (invio tramite Web3Forms, senza ricaricare la pagina)
   const form = $('#form');
   if (form) form.addEventListener('submit', async e => {
     e.preventDefault();
@@ -118,11 +118,11 @@
       if (primo) primo.focus();
       return;
     }
-    if (form._honey && form._honey.value) return;
+    if (form.botcheck && form.botcheck.value) return;
     const btn = $('button[type=submit]', form);
     btn.disabled = true; btn.textContent = 'Invio in corso…';
     try {
-      const r = await fetch(form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/'), {
+      const r = await fetch(form.action, {
         method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form)
       });
       const j = await r.json().catch(() => ({}));

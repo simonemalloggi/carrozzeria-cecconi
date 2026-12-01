@@ -29,11 +29,11 @@ Realizzato da BeeStudio.
    - dominio nudo `@` record A verso 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
 3. Solo dopo che il sito risponde sul dominio, disdici il piano Wix.
 
-Se il dominio è stato acquistato tramite Wix va prima trasferito a un registrar esterno (es. Aruba, Register.it, Cloudflare), altrimenti con la disdetta si perde.
+Il dominio è registrato su Wix: si tiene lì e si cambiano solo i record DNS (Wix non permette di cambiare i nameserver). Disdire solo il piano sito Wix, non il dominio; trasferirlo a un registrar esterno alla prossima scadenza.
 
 ## Modulo contatti
 
-Usa FormSubmit (gratuito, nessun account). Alla prima richiesta inviata dal sito arriva a `cecconi.mi@virgilio.it` una mail di attivazione da confermare: fino ad allora i messaggi non vengono consegnati. Fai tu un invio di prova subito dopo la pubblicazione.
+Usa Web3Forms (gratuito). La chiave `access_key` nel modulo di `site/index.html` è legata a `cecconi.mi@virgilio.it`: i messaggi arrivano lì. Per cambiare destinatario serve una nuova chiave da web3forms.com.
 
 ## Modifiche frequenti
 
