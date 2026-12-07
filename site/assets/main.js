@@ -137,6 +137,7 @@
       const j = await r.json().catch(() => ({}));
       if (!r.ok || j.success === 'false' || j.success === false) throw new Error(j.message || 'errore');
       form.reset();
+      window.bsConta && bsConta('form');
       esito.textContent = 'Grazie! Richiesta inviata: ti risponderemo al più presto.';
       esito.classList.add('ok');
     } catch {
